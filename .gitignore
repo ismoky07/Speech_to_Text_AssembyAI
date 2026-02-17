@@ -1,0 +1,5 @@
+.env
+temp_audio_file
+transcript.pdf
+gpt_output.pdf
+.claude/
